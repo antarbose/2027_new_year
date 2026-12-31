@@ -32,11 +32,12 @@ let isOpened = false;
 // Open the envelope when the wax seal is clicked
 waxSeal.addEventListener("click", function () {
 
-    // Prevent multiple clicks
-    if (isOpened) {
+    // Lock the envelope until midnight in the surprise version
+    if (!testMode && Date.now() < newYearDate) {
         return;
     }
 
+    if (isOpened) return;
     isOpened = true;
 
     letterOpened = true;
@@ -400,7 +401,7 @@ function updateCountdown() {
             showCelebrationButton();
         }
 
-        
+
     }
 
     const now = Date.now();
