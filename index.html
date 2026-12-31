@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Something for Brishti</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background atmosphere -->
+    <div class="background-glow"></div>
+
+    <!-- Floating balloons -->
+    <div class="balloon-layer">
+        <div class="balloon balloon-1"></div>
+        <div class="balloon balloon-2"></div>
+        <div class="balloon balloon-3"></div>
+        <div class="balloon balloon-4"></div>
+        <div class="balloon balloon-5"></div>
+        <div class="balloon balloon-6"></div>
+    </div>
+
+    <!-- Glitter particles -->
+    <div class="stars-layer">
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+    </div>
+
+    <!-- Floating golden hearts -->
+    <div class="hearts-layer">
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+    </div>
+
+    <!-- Celebration canvas -->
+    <canvas id="celebrationCanvas"></canvas>
+
+    <!-- Main website container -->
+    <main class="main-container">
+
+        <div class="intro">
+
+            <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+            <h1>
+                For Brishti
+            </h1>
+
+            <p class="subtitle">
+                A new year, a little surprise,
+                and a few words from the heart.
+            </p>
+
+            <!-- New Year Countdown -->
+            <div class="countdown-container">
+
+                <p class="countdown-heading">
+                    COUNTING DOWN TO A NEW BEGINNING
+                </p>
+
+                <div class="countdown">
+
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>DAYS</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>HOURS</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>MINUTES</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>SECONDS</small>
+                    </div>
+
+                </div>
+
+                <p class="countdown-footer">
+                    Until the magic of 2027 begins ✨
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- Envelope section -->
+        <section class="envelope-section">
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-preview">
+
+                    <p>Dear Brishti,</p>
+
+                    <p>
+                        There's something
+                        I'd like you to read...
+                    </p>
+
+                </div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="wax-seal" id="waxSeal">
+                    B
+                </div>
+
+            </div>
+
+            <p class="click-instruction">
+                Click the seal to open
+            </p>
+
+        </section>
+
+
+        <!-- Letter section (initially hidden) -->
+        <section class="letter-container" id="letterContainer">
+
+            <div class="letter-paper">
+
+                <p class="letter-date">
+                    31 December 2026
+                </p>
+
+                <h2>Dear Brishti,</h2>
+
+                <div class="letter-message">
+
+                    <p>
+                        As another year comes to an end, I just wanted
+                        to take a moment to wish you something special.
+                    </p>
+
+                    <p>
+                        I hope 2027 brings you happiness in the smallest
+                        moments, courage for every new beginning,
+                        and countless reasons to smile.
+                    </p>
+
+                    <p>
+                        May you achieve the things you've been dreaming
+                        about, make beautiful memories, and never lose
+                        the little things that make you who you are.
+                    </p>
+
+                    <p>
+                        And hopefully, somewhere along the way,
+                        this year gives you a few more lovely memories
+                        to look back on.
+                    </p>
+
+                    <p>
+                        Here's to a fresh chapter, unexpected happiness,
+                        and a wonderful year ahead.
+                    </p>
+
+                </div>
+
+                <p class="letter-signature">
+                    With warmth,<br>
+                    Antar
+                </p>
+                <button id="startCelebrationBtn" class="celebration-button" style="display: none;">
+                    ✨ Step Into 2027 ✨
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- GRAND NEW YEAR REVEAL -->
+
+        <section class="new-year-section" id="newYearSection">
+
+            <div class="reveal-content">
+
+                <p class="reveal-eyebrow">
+                    ✨ A BRAND NEW CHAPTER BEGINS ✨
+                </p>
+
+                <h2>HAPPY NEW YEAR</h2>
+
+                <h1 class="year-number">2027</h1>
+
+                <div class="reveal-divider">✦ ───────── ✦</div>
+
+                <h3>To Brishti ♡</h3>
+
+                <p class="reveal-message">
+                    May this year bring you countless reasons
+                    to smile, beautiful memories to cherish,
+                    and happiness in every little moment.
+                </p>
+
+                <p class="reveal-wish">
+                    Here's to a beautiful 2027!
+                </p>
+
+                <p class="reveal-signature">
+                    With warmth,<br>
+                    <span>Antar</span>
+                </p>
+
+            </div>
+
+            <button id="enableMusicBtn" class="music-button">
+                ♫ Enable Music
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- New Year Celebration Music -->
+    <audio id="newYearMusic" loop preload="auto">
+        <source src="music/newyear-song.mp3" type="audio/mpeg">
+    </audio>
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
